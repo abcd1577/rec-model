@@ -1,0 +1,21 @@
+{
+  "rows": 2173303,
+  "users": 27225,
+  "num_items": 7583,
+  "label": "is_click",
+  "split_counts": {
+    "train": 986380,
+    "test_rand": 940327,
+    "val": 123298,
+    "test_std": 123298
+  },
+  "propensity": {
+    "pi_rand": 0.4326718363707224,
+    "pi_std": 0.5673281636292776,
+    "ips_clip_max": 10.0
+  },
+  "train_positive_rate": 0.4616040587425232,
+  "val_positive_rate": 0.44003957509994507,
+  "test_std_positive_rate": 0.4432675242424011,
+  "test_rand_positive_rate": 0.17656517028808594
+}

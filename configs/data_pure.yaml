@@ -1,0 +1,41 @@
+# =============================================================================
+# KuaiRand-Pure 数据配置（E0/E1/E2 共用）
+# =============================================================================
+# 说明：
+#   - 三个实验（baseline / IPS / DRO）必须用同一份数据切分，结果才可对比
+#   - 修改本文件后，请重新运行：python scripts/prepare_data.py
+# =============================================================================
+
+data:
+  version: pure
+
+  # 预测标签：与 KuaiRand 论文、SASRec、DebiasedSR_DRO 一致，主任务用点击
+  label: is_click
+
+  # 历史序列最大长度（DebiasedSR_DRO 论文 Appendix C 使用 50）
+  max_seq_len: 50
+
+  # 可选：只保留主 Feed（tab=1 约占 84.8%）。null 表示不过滤
+  tab_filter: null
+
+  # ---------------------------------------------------------------------------
+  # 数据切分（仅对 is_rand=0 的标准推荐日志做时间切分）
+  # ---------------------------------------------------------------------------
+  # random 日志（is_rand=1）整表作为 test_rand，不参与训练
+  #
+  # 标准日志按全局 time_ms 排序后：
+  #   [0 ........ train_ratio ....... train+val ....... 1.0]
+  #   |    train (80%)    |  val (10%) | test_std (10%)|
+  split:
+    train_ratio: 0.8
+    val_ratio: 0.1
+    test_std_ratio: 0.1
+
+  # IPS 逆倾向得分裁剪上限（Schnabel 2016；防止 1/p 过大导致训练爆炸）
+  ips_clip_max: 10.0
+
+  # 调试时可设为整数（如 500）只保留部分用户；正式实验设为 null
+  subsample_users: null
+
+  # 预处理结果缓存目录（parquet + json 统计）
+  cache_dir: outputs/cache/pure_v1

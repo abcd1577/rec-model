@@ -1,0 +1,32 @@
+# =============================================================================
+# E0：SASRec + 标准 BCE（有偏训练 baseline）
+# =============================================================================
+# 论文：Kang & McAuley, Self-Attentive Sequential Recommendation, ICDM 2018
+# 本阶段只配置数据；模型超参在实现 SASRec 时再启用
+# =============================================================================
+
+experiment:
+  name: e0_sasrec_baseline
+  loss: bce
+  description: "SASRec trained on standard logs; evaluate on test_std and test_rand"
+
+# 引用共用数据配置（prepare_data.py 默认读取 data_pure.yaml）
+data_config: configs/data_pure.yaml
+
+# 以下模型字段先占位，训练脚本实现后生效
+model:
+  hidden_size: 64
+  num_layers: 2
+  num_heads: 2
+  dropout: 0.2
+
+train:
+  batch_size: 256
+  lr: 0.001
+  epochs: 10
+  seed: 42
+
+output:
+  checkpoint_dir: outputs/checkpoints/e0
+  metrics_file: outputs/results/e0_metrics.json
+  tensorboard_dir: outputs/logs/e0

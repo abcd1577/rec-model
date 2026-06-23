@@ -1,0 +1,30 @@
+# =============================================================================
+# E1：SASRec + IPS 加权 BCE
+# =============================================================================
+# 论文：Schnabel et al., Recommendations as Treatments, ICML 2016
+# propensity 由 is_rand 估计，见 data_pure.yaml 与 preprocess.py
+# =============================================================================
+
+experiment:
+  name: e1_sasrec_ips
+  loss: ips_bce
+  description: "IPS-weighted BCE; propensity from is_rand marginal"
+
+data_config: configs/data_pure.yaml
+
+model:
+  hidden_size: 64
+  num_layers: 2
+  num_heads: 2
+  dropout: 0.2
+
+train:
+  batch_size: 256
+  lr: 0.001
+  epochs: 10
+  seed: 42
+
+output:
+  checkpoint_dir: outputs/checkpoints/e1
+  metrics_file: outputs/results/e1_metrics.json
+  tensorboard_dir: outputs/logs/e1

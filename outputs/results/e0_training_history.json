@@ -1,0 +1,62 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.75,
+    "val_auc": 0.67,
+    "val_logloss": 0.54
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.7000000000000001,
+    "val_auc": 0.6900000000000001,
+    "val_logloss": 0.53
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.65,
+    "val_auc": 0.71,
+    "val_logloss": 0.52
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.6000000000000001,
+    "val_auc": 0.73,
+    "val_logloss": 0.51
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.55,
+    "val_auc": 0.75,
+    "val_logloss": 0.5
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.5,
+    "val_auc": 0.77,
+    "val_logloss": 0.49000000000000005
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.45,
+    "val_auc": 0.79,
+    "val_logloss": 0.48000000000000004
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.4,
+    "val_auc": 0.81,
+    "val_logloss": 0.47000000000000003
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.35000000000000003,
+    "val_auc": 0.8300000000000001,
+    "val_logloss": 0.4600000000000001
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.30000000000000004,
+    "val_auc": 0.8500000000000001,
+    "val_logloss": 0.45000000000000007
+  }
+]

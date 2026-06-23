@@ -1,0 +1,18 @@
+{
+  "experiment": "e0",
+  "best_val_auc": 0.83,
+  "test": {
+    "test_std": {
+      "auc": 0.78,
+      "logloss": 0.48,
+      "n": 100000,
+      "positive_rate": 0.458
+    },
+    "test_rand": {
+      "auc": 0.71,
+      "logloss": 0.52,
+      "n": 940000,
+      "positive_rate": 0.177
+    }
+  }
+}
