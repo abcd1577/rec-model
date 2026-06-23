@@ -7,7 +7,7 @@ __pycache__/
 .vscode/
 
 # 数据集，不上传
-data/
+/data/
 
 # 训练产出（体积大）
 outputs/logs/
