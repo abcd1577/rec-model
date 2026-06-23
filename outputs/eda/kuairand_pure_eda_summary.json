@@ -1,0 +1,149 @@
+{
+  "dataset": "KuaiRand-Pure",
+  "log_rows": 2173305,
+  "log_files": {
+    "random_4_22_5_08": 940328,
+    "standard_4_08_4_21": 937480,
+    "standard_4_22_5_08": 295497
+  },
+  "unique_users_in_logs": 27225,
+  "unique_videos_in_logs": 7583,
+  "unique_videos_in_pool": 7583,
+  "user_features_rows": 27285,
+  "date_range": {
+    "min": "2022-04-09 03:46:03.278000",
+    "max": "2022-05-08 15:52:10.564000"
+  },
+  "is_rand_rate": 0.4326718363707224,
+  "sequence_length": {
+    "user_count": 27225,
+    "min": 1,
+    "max": 1766,
+    "mean": 79.8275482093664,
+    "median": 57.0,
+    "p90": 165.0,
+    "p95": 221.0,
+    "p99": 379.0,
+    "users_ge_50": 15484,
+    "users_ge_100": 7012,
+    "users_ge_200": 1750
+  },
+  "feedback_rates_overall": {
+    "is_click": 0.3360118970930896,
+    "is_like": 0.012464432035279003,
+    "is_follow": 0.0007201017437045163,
+    "is_comment": 0.0015869846096082279,
+    "is_forward": 0.0006832914309272886,
+    "is_hate": 0.0007854400488840953,
+    "long_view": 0.2241030247034009,
+    "is_profile_enter": 0.015770465508030865,
+    "play_time_ms_median": 2893.0,
+    "duration_ms_median": 73133.0,
+    "finish_rate_approx": 0.12295421029261884
+  },
+  "feedback_rates_by_source": {
+    "random_4_22_5_08": {
+      "is_click": 0.17656498583473001,
+      "is_like": 0.004757914259705124,
+      "is_follow": 0.0002616108421742201,
+      "is_comment": 0.0003541317497724198,
+      "is_forward": 0.0003456240801082176,
+      "is_hate": 0.0011581065330395351,
+      "long_view": 0.08528194417267167,
+      "is_profile_enter": 0.0055587045783009525,
+      "play_time_ms_median": 2091.0,
+      "duration_ms_median": 76866.0,
+      "finish_rate_approx": 0.06329706230166494
+    },
+    "standard_4_08_4_21": {
+      "is_click": 0.4615890062604069,
+      "is_like": 0.018540148632662706,
+      "is_follow": 0.000986688768495081,
+      "is_comment": 0.002548323749118647,
+      "is_forward": 0.0009749551723291935,
+      "is_hate": 0.0004138759374876664,
+      "long_view": 0.33520537526707267,
+      "is_profile_enter": 0.025093895436591112,
+      "play_time_ms_median": 4901.0,
+      "duration_ms_median": 70160.0,
+      "finish_rate_approx": 0.17277595255365447
+    },
+    "standard_4_22_5_08": {
+      "is_click": 0.4450028257478079,
+      "is_like": 0.017712531768512032,
+      "is_follow": 0.0013333468698497786,
+      "is_comment": 0.002460261863910632,
+      "is_forward": 0.0008324957613782882,
+      "is_hate": 0.0007783496955975865,
+      "long_view": 0.31338050809314477,
+      "is_profile_enter": 0.018687160952564664,
+      "play_time_ms_median": 4675.0,
+      "duration_ms_median": 69708.0,
+      "finish_rate_approx": 0.1547325353556889
+    }
+  },
+  "tab_distribution": {
+    "1.0": 1843924,
+    "0.0": 152367,
+    "4.0": 79197,
+    "2.0": 41661,
+    "6.0": 36536,
+    "11.0": 6273,
+    "5.0": 3446,
+    "8.0": 3420,
+    "3.0": 3412,
+    "12.0": 1338
+  },
+  "video_type_distribution": {
+    "NORMAL": 7506,
+    "AD": 76,
+    "UNKNOWN": 1
+  },
+  "user_active_degree": {
+    "full_active": 17959,
+    "high_active": 6158,
+    "middle_active": 2133,
+    "2_14_day_new": 635,
+    "low_active": 300,
+    "single_low_active": 68,
+    "30day_retention": 15,
+    "day_new": 11,
+    "UNKNOWN": 6
+  },
+  "missing_values_logs": {
+    "is_click": 1,
+    "is_like": 1,
+    "is_follow": 1,
+    "is_comment": 1,
+    "is_forward": 1,
+    "is_hate": 1,
+    "long_view": 1,
+    "play_time_ms": 2,
+    "duration_ms": 2,
+    "profile_stay_time": 2,
+    "comment_stay_time": 2,
+    "is_profile_enter": 2,
+    "is_rand": 2,
+    "tab": 2
+  },
+  "missing_values_users": {
+    "onehot_feat4": 874,
+    "onehot_feat12": 714,
+    "onehot_feat13": 714,
+    "onehot_feat14": 714,
+    "onehot_feat15": 714,
+    "onehot_feat16": 714,
+    "onehot_feat17": 714
+  },
+  "debias_click_gap": {
+    "random_click_rate": 0.1765651736045014,
+    "standard_click_rate": 0.45761393571326614,
+    "random_rows": 940327,
+    "standard_rows": 1232976
+  },
+  "video_coverage": {
+    "log_videos_in_pool": 7583,
+    "log_videos_not_in_pool": 0,
+    "pool_videos_never_logged": 0
+  }
+}
